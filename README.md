@@ -35,5 +35,6 @@ Provides business insights for better sales decision-making.
 **📷 Dashboard Preview**
 
 **📷 Dashboard Preview**
+**
+<img width="1546" height="868" alt="image" src="https://github.com/user-attachments/assets/94d8fb15-5aaa-4f66-8392-7b7adfc09515" />
 
-(Add your dashboard screenshot here)
